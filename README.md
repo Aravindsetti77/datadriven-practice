@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/timber_willow_1564), commi
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Medium | 2026-12-12 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-12-12 |
 
 <!-- datadriven:index:end -->
