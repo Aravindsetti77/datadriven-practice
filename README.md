@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/timber_willow_1564), commi
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-12-12 |
 | [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Medium | 2026-12-12 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-12-12 |
 
