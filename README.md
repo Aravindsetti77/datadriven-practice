@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/timber_willow_1564), commi
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Transform Column](./practice/python/transform-column) | Python | Easy | 2026-12-12 |
 | [Batch Records](./practice/python/batch-records) | Python | Easy | 2026-12-12 |
 | [Carrying Forward](./practice/python/carrying-forward) | Python | Easy | 2026-12-12 |
 | [Views by Content Type](./practice/sql/views-by-content-type) | SQL | Easy | 2026-12-12 |
