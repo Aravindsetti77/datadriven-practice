@@ -8,7 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/timber_willow_1564), commi
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
-| [Explode List](./practice/python/explode-list) | Python | Easy | 2026-12-12 |
+| [Back From the Lab](./practice/python/back-from-the-lab) | Python | Easy | 2026-12-12 |
 | [Transform Column](./practice/python/transform-column) | Python | Easy | 2026-12-12 |
 | [The Last Few](./practice/python/the-last-few) | Python | Easy | 2026-12-12 |
 | [Saving From Scratch](./practice/python/saving-from-scratch) | Python | Easy | 2026-12-12 |
