@@ -14,7 +14,7 @@ Scored work from [DataDriven](https://datadriven.io/u/timber_willow_1564), commi
 | [Carrying Forward](./practice/python/carrying-forward) | Python | Easy | 2026-12-12 |
 | [In Plain View](./practice/sql/in-plain-view) | SQL | Easy | 2026-12-12 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-12-12 |
-| [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Medium | 2026-12-12 |
+| [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-12-12 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-12-12 |
 
 <!-- datadriven:index:end -->
