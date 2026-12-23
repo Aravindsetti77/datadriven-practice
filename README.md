@@ -10,7 +10,7 @@ Scored work from [DataDriven](https://datadriven.io/u/timber_willow_1564), commi
 |---|---|---|---|
 | [Explode List](./practice/python/explode-list) | Python | Easy | 2026-12-12 |
 | [Transform Column](./practice/python/transform-column) | Python | Easy | 2026-12-12 |
-| [Batch Records](./practice/python/batch-records) | Python | Easy | 2026-12-12 |
+| [The Last Few](./practice/python/the-last-few) | Python | Easy | 2026-12-12 |
 | [Carrying Forward](./practice/python/carrying-forward) | Python | Easy | 2026-12-12 |
 | [In Plain View](./practice/sql/in-plain-view) | SQL | Easy | 2026-12-12 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-12-12 |
